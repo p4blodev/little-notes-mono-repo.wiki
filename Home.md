@@ -2,5 +2,5 @@
 
 ## Heroku deploy
 * In terminal execute this comand: `heroku create`
-* En Heroku Add config values for app
+* En Heroku config values for app
 * In terminal execute this comand: `git push heroku main` to deploy.
